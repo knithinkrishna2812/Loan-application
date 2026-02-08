@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Loan Resume Experience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Progress -->
+  <div class="progress">
+    <h3>Loan Progress</h3>
+    <div class="step done">✔ Personal Details</div>
+    <div class="step done">✔ Income Details</div>
+    <div class="step active">⏳ Loan Details</div>
+    <div class="step">⬜ Documents</div>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div id="resumeBox" class="resume hidden">
+      <h2>Welcome back 👋</h2>
+      <p id="pauseReason"></p>
+      <p class="safe">Your data is saved safely.</p>
+      <button onclick="resume()">Resume Application</button>
+    </div>
+
+    <div class="form">
+      <h2>Loan Details</h2>
+
+      <label>Name</label>
+      <input id="name" type="text" placeholder="Enter name">
+
+      <label>Loan Type</label>
+      <select id="loanType" onchange="loanChanged()">
+        <option value="">Select loan</option>
+        <option value="education">Education Loan</option>
+        <option value="business">Business Loan</option>
+      </select>
+
+      <div id="education" class="hidden">
+        <label>College Name</label>
+        <input id="college" type="text">
+      </div>
+
+      <div id="business" class="hidden">
+        <label>Business Name</label>
+        <input id="businessName" type="text">
+      </div>
+
+      <button onclick="pause()">Simulate Pause</button>
+    </div>
+
+  </div>
+
+  <!-- Readiness -->
+  <div class="readiness">
+    <h3>Loan Readiness</h3>
+    <p id="status">🔴 Not ready</p>
+    <p id="pending">Pending: Loan details</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
